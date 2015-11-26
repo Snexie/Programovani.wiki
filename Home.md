@@ -1,6 +1,8 @@
 double
 argument - double d=Double.parseDouble(args[0])
+
 if (d == 0)
+
 if ((d >= 0.0001) && (d <= 0.0001))
 
 print double - System.out.print(" %f")
