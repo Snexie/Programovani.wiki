@@ -42,3 +42,5 @@ int - 32 bitù
 http://git-scm.com/book/cs/v1
 
 https://docs.oracle.com/javase/tutorial/java/javaOO/classdecl.html
+
+### 26.11.### 
